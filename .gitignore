@@ -19,6 +19,10 @@
 2025/.vs/
 2025/**/.vscode/
 
+### 2026 (Go) ###
+2026/.env
+2026/**/input.txt
+
 ### IntelliJ IDEA ###
 .idea/
 2024/.idea/
